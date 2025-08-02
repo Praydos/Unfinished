@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "694979494842",
+    "project_id": "pfeapp-a25e9",
+    "storage_bucket": "pfeapp-a25e9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694979494842:android:2290bd49d01705d8929383",
+        "android_client_info": {
+          "package_name": "com.example.pfe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6lbArvjfFXJIkr5hWPoVdvw_mBYy4fIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

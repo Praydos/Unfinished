@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145747460016",
+    "project_id": "dumbauth",
+    "storage_bucket": "dumbauth.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145747460016:android:5ca96b793b55d859066075",
+        "android_client_info": {
+          "package_name": "com.example.crnc_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0DRvySWWGS8vB_MMlowWk9TS8mBOVD2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
